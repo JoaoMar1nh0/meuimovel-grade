@@ -1,0 +1,217 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><title>Meu Imóvel, 29/12 a 07/01</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: imobiliária de bairro, direta e calorosa
+   IDEA: a grade do perfil vira a pauta de aprovação, como no planner do FutShow
+   PICTURE: celular com o feed novo + os posts que já estão no ar
+   COLOUR and TYPE: laranja Meu Imóvel, preto, creme; Montserrat 900
+   LAYOUT: topo com prévia, calendário, posts com aprovar/ajuste, barra de envio */
+:root{color-scheme:light dark;--o:#EC7A22;--o2:#d96c17;--k:#141414;--bg:light-dark(#FAF8F5,#121110);--ink:light-dark(#1b1714,#f1ece6);--mu:light-dark(#6b625a,#b3a99f);--ln:light-dark(#e6ddd3,#2c2723);--cd:light-dark(#fff,#1c1916);--ac:light-dark(#b85a12,#f39a52)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Montserrat,system-ui,sans-serif;overflow-x:clip;padding-bottom:110px}
+.w{max-width:1200px;margin:0 auto;padding:0 max(16px,4vw)}h1,h2,h3{font-weight:900;line-height:1.02;margin:0;letter-spacing:-.01em}h2{font-size:clamp(30px,4.4vw,44px)}p{margin:0}
+button{font:700 15px/1 Montserrat,sans-serif;min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--ln);background:var(--cd);color:var(--ink);cursor:pointer}:focus-visible{outline:3px solid var(--o);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+.top{background:var(--o);color:#fff;padding:clamp(28px,5vw,64px) 0}.top .w{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,5vw,72px);align-items:center}.top h1{font-size:clamp(40px,6vw,74px)}.top h1 b{color:var(--k)}.top p{font-size:18px;color:#fff3e8;margin:22px 0 28px;max-width:34em}.top ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px 32px}.top li{color:#fff3e8}.top li b{display:block;font:900 48px/1 Montserrat;color:#fff}
+.ph{background:#0f0d0c;border-radius:26px;padding:16px;max-width:420px;width:100%;justify-self:center;color:#fff}.pf{display:flex;gap:14px;align-items:center;margin-bottom:14px}.av{width:66px;height:66px;border-radius:50%;background:var(--o);display:grid;place-items:center;font:900 13px/1.05 Montserrat;text-align:center;box-shadow:0 0 0 3px #fff3;flex:none}.pf small{display:block;color:#c9bfb5;font-size:12.5px;line-height:1.4}.gr{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;max-height:540px;overflow-y:auto;border-radius:8px}.gr a{position:relative;display:block;aspect-ratio:4/5;background:#26211d;color:#fff;text-decoration:none}.gr img{width:100%;height:100%;object-fit:cover;display:block}.gr i{position:absolute;right:8px;top:8px;border:solid transparent;border-width:7px 0 7px 12px;border-left-color:#fff;filter:drop-shadow(0 1px 3px #000)}.gr .nw{position:absolute;left:6px;bottom:6px;background:var(--o);font-size:10px;font-weight:800;padding:2px 6px;border-radius:5px}.gr .old span{position:absolute;inset:0;padding:8px;display:flex;flex-direction:column;justify-content:flex-end;font-size:11.5px;font-weight:700;line-height:1.25}.gr .old em{font-style:normal;color:#a99e93;font-size:10.5px}.gr .old small{color:var(--o);font-size:10.5px;margin-top:3px}
+.lg{display:flex;gap:14px;font-size:12px;color:#c9bfb5;margin-top:10px}.lg b{display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--o);margin-right:5px;vertical-align:-1px}.lg b.g{background:#26211d;border:1px solid #444}
+@media(max-width:820px){.top .w{grid-template-columns:1fr}}
+.prof{padding:clamp(36px,5vw,60px) 0 0}.pg{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:20px}.box{background:var(--cd);border:1px solid var(--ln);border-radius:16px;padding:22px}.box h3{font-size:20px;margin-bottom:10px}.box pre{margin:0 0 12px}.hl{display:flex;flex-wrap:wrap;gap:12px;margin:6px 0 14px}.hl span{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:12px;font-weight:700;width:92px;text-align:center}.hl span::before{content:"";width:58px;height:58px;border-radius:50%;background:var(--o);box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--ln)}.hl span.nv::before{background:var(--k)}.box p{color:var(--mu);font-size:15px}@media(max-width:820px){.pg{grid-template-columns:1fr}}
+.cal{padding:clamp(36px,5vw,60px) 0}.cl{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:22px}.cl>i{font-style:normal;font-size:14px;color:var(--mu);padding:0 4px}.cl a{border-radius:12px;background:var(--cd);border:2px solid var(--ln);color:var(--ink);text-decoration:none;padding:10px;min-height:122px;display:flex;flex-direction:column}.cl a.r{background:var(--k);color:#fff;border-color:var(--k)}.cl a.rp{background:light-dark(#fde9d7,#3a2616);border-color:light-dark(#f6c9a1,#5c3a1d)}.cl a.r.rp{background:#3a2616;color:#fff}.cl b{font:900 24px/1 Montserrat}.cl em{font-style:normal;font-size:13px;opacity:.8;margin:3px 0 8px}.cl a span{font-size:13.5px;line-height:1.25;font-weight:600}.cl a.s-ok{border-color:#25D366}.cl a.s-aj{border-color:#f0a020}
+@media(max-width:820px){.cl{grid-template-columns:1fr}.cl>i,.cl>span{display:none}.cl a{min-height:0;display:grid;grid-template-columns:64px 78px 1fr;align-items:center;gap:8px}.cl em{margin:0}}
+article{border-top:1px solid var(--ln);padding:clamp(28px,4vw,48px) 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px)}.rail{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.rail img{flex:0 0 min(100%,400px);width:min(100%,400px);aspect-ratio:4/5;object-fit:cover;border-radius:12px;scroll-snap-align:start}.rail.tall video{height:min(640px,150vw);aspect-ratio:9/16;border-radius:12px;background:#000;object-fit:cover;max-width:100%}.dt{color:var(--ac);font-weight:800}article h3{font-size:clamp(26px,3.4vw,36px);margin:6px 0 8px}.mt{color:var(--mu);font-size:15px;font-weight:600}.gl{margin-top:10px;font-size:15px}.wn{margin-top:10px;background:light-dark(#fff4d6,#3a300f);border:1px solid light-dark(#f2d27a,#6b5718);border-radius:10px;padding:10px 12px;font-size:14.5px;font-weight:600}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15.5px/1.6 Montserrat,sans-serif;background:var(--cd);border:1px solid var(--ln);border-radius:12px;padding:18px;margin:18px 0 14px}.bt,.ap{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:12px}.ap button{flex:1 1 150px;min-height:52px;font-size:17px}.ok[aria-pressed=true]{background:#25D366;border-color:#25D366;color:#06301a}.aj[aria-pressed=true]{background:#f0a020;border-color:#f0a020;color:#2b1a00}label{display:block;font-size:15px}label[hidden]{display:none}textarea{display:block;width:100%;margin-top:6px;font:16px/1.4 Montserrat,sans-serif;padding:12px;border-radius:10px;border:1px solid var(--ln);background:var(--cd);color:var(--ink)}@media(max-width:820px){article{grid-template-columns:1fr}}
+.bank{padding:clamp(36px,5vw,60px) 0;border-top:1px solid var(--ln)}.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:15px;background:var(--cd)}th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--ln);vertical-align:top}th{font-weight:800;background:light-dark(#f3ece4,#211d19)}td.nr{white-space:nowrap;font-weight:700;color:var(--ac)}@media(max-width:600px){table{font-size:13px}th:nth-child(1),td:nth-child(1){display:none}}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--k);color:#fff;padding:12px max(16px,4vw) calc(12px + env(safe-area-inset-bottom,0px));display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;z-index:5}.bar a,.bar button{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;font-weight:800;font-size:15px;text-decoration:none;border:0}.bar a{background:#25D366;color:#06301a}.bar button{background:#ffffff22;color:#fff}.bar div{display:flex;flex-wrap:wrap;gap:8px}@media(max-width:600px){.bar span{display:none}.bar div{width:100%;flex-wrap:nowrap}.bar a,.bar button{flex:1;justify-content:center;padding:0 6px;font-size:13px;text-align:center;line-height:1.1}}
+</style></head><body>
+<header class="top"><div class="w"><div><h1>Virada do ano<br><b>pra aprovar</b></h1><p>Um post por dia no @meuimovel.imb, de 29/12 a 07/01. Os imóveis foram escolhidos pelos portais: são os que mais trazem lead no ZAP, quase todos até R$ 380 mil. Carrosséis com fotos limpas e o nome de cada ambiente, Reels com música calma e nenhum post pedindo comentário. Nada repete o que foi ao ar em dezembro. Aprova ou pede ajuste em cada um e manda a resposta no final.</p><ul><li><b>10</b>posts</li><li><b>10</b>novos</li><li><b>1</b>reeditado</li><li><b>3</b>Reels</li><li><b>6</b>carrosséis</li></ul></div>
+<div class="ph"><div class="pf"><div class="av" style="overflow:hidden"><img src="logo_av.jpg" alt="" style="width:100%;height:100%;object-fit:cover"></div><div><b>meuimovel.imb</b><small>Meu Imóvel | Imobiliária · 6.572 seguidores<br>Freguesia do Ó · CRECI 36.921-J</small></div></div><div class="gr" tabindex="0" aria-label="Prévia do perfil"><a href="#dia-10"><img src="t_d07_1.jpg" alt="3 imóveis até R$ 380 mil" loading="lazy"><i></i><b class="nw">novo</b></a><a href="#dia-9"><img src="t_d06_1.jpg" alt="Apê com piscina por R$ 340 mil" loading="lazy"><b class="nw">novo</b></a><a href="#dia-8"><img src="t_d05_1.jpg" alt="Andar alto, vista livre, R$ 375 mil" loading="lazy"><b class="nw">novo</b></a><a href="#dia-7"><img src="t_d04_1.jpg" alt="Sobrado pelo preço de apê" loading="lazy"><b class="nw">novo</b></a><a href="#dia-6"><img src="t_d03_1.jpg" alt="Morar sozinho por R$ 209 mil" loading="lazy"><b class="nw">novo</b></a><a href="#dia-5"><img src="t_d02_1.jpg" alt="Plantão: o que muda no Minha Casa, Minha Vida em 2027" loading="lazy"><b class="nw">novo</b></a><a href="#dia-4"><img src="t_d01_1.jpg" alt="Entra comigo nesse apê" loading="lazy"><i></i><b class="nw">novo</b></a><a href="#dia-3"><img src="t_d31_1.jpg" alt="Feliz 2027" loading="lazy"><b class="nw">novo</b></a><a href="#dia-2"><img src="t_d30_1.jpg" alt="Apê novinho no Piqueri por R$ 345 mil" loading="lazy"><b class="nw">novo</b></a><a href="#dia-1"><img src="t_d29_1.jpg" alt="Sobrado no Parque São Domingos" loading="lazy"><i></i><b class="nw">novo</b></a><a class="old"><span><em>17/12</em>Casa com piscina R$ 1 mi (foto)<small>83 ❤</small></span></a><a class="old"><span><em>15/12</em>Sobrado novo no Imirim, R$ 950 mil<small>16 ❤</small></span></a><a class="old"><span><em>14/12</em>Itaú no Minha Casa, Minha Vida<small>47 ❤ · 13 💬</small></span></a><a class="old"><span><em>09/12</em>Casa com piscina R$ 1 mi (Reels)<small>197 ❤ · 39 💬</small></span></a><a class="old"><span><em>08/12</em>Porteira fechada R$ 895 mil<small>240 ❤ · 6 💬</small></span></a><a class="old"><span><em>04/12</em>Térrea em condomínio R$ 490 mil<small>15 ❤ · 1 💬</small></span></a><a class="old"><span><em>04/12</em>Aviso: instabilidade na Caixa<small>4 ❤</small></span></a><a class="old"><span><em>02/12</em>Casa em Santana de Parnaíba<small>29 ❤ · 2 💬</small></span></a><a class="old"><span><em>02/12</em>Apê com lazer R$ 340 mil<small>39 ❤</small></span></a></div><div class="lg"><span><b></b>novo na grade</span><span><b class="g"></b>já está no ar</span></div></div></div></header>
+
+<section class="prof"><div class="w"><h2>Perfil</h2><div class="pg">
+<div class="box"><h3>Bio</h3><pre id="bio">🏡 Imóveis na Freguesia do Ó e Zona Norte
+🔑 Do primeiro apê ao alto padrão, com o financiamento do começo ao fim
+📍 Freguesia do Ó · CRECI 36.921-J
+⤵️ Fale com um corretor</pre><div class="bt"><button id="cbio">Copiar bio</button></div><p>Hoje a bio diz “os imóveis mais desejados para os compradores mais exigentes”. Os posts com mais comentário são de casa e de financiamento, então a bio nova fala com quem procura o primeiro imóvel e com quem quer mais espaço.</p></div>
+<div class="box"><h3>Destaques</h3><div class="hl"><span>Casas</span><span>Apês</span><span class="nv">Até 400 mil</span><span class="nv">Financiamento</span><span>Depoimentos</span><span>Nosso time</span></div><p>Mantém Casas, Apartamentos, Depoimentos e Nosso Time. Em preto, dois destaques novos: “Até 400 mil” com os stories dos apês de parcela baixa, e “Financiamento” juntando Dúvidas e o vídeo do Itaú. “Sobre Nós” entra dentro de “Nosso time”.</p></div>
+</div></div></section>
+
+<section class="cal"><div class="w"><h2>Os 10 dias na tela</h2><p style="color:var(--mu);margin-top:8px">Em preto, os Reels. Em laranja claro, o vídeo reeditado. Toca num dia pra ir ao post.</p><div class="cl"><i>seg</i><i>ter</i><i>qua</i><i>qui</i><i>sex</i><i>sáb</i><i>dom</i><span></span><a href="#dia-1" data-n="1" class="r rp"><b>29/12</b><em>Reels</em><span>Sobrado no Parque São Domingos</span></a><a href="#dia-2" data-n="2" class=""><b>30/12</b><em>Carrossel</em><span>Apê novinho no Piqueri por R$ 345 mil</span></a><a href="#dia-3" data-n="3" class=""><b>31/12</b><em>Foto</em><span>Feliz 2027</span></a><a href="#dia-4" data-n="4" class="r"><b>01/01</b><em>Reels</em><span>Entra comigo nesse apê</span></a><a href="#dia-5" data-n="5" class=""><b>02/01</b><em>Carrossel</em><span>Plantão: o que muda no Minha Casa, Minha Vida em 2027</span></a><a href="#dia-6" data-n="6" class=""><b>03/01</b><em>Carrossel</em><span>Morar sozinho por R$ 209 mil</span></a><a href="#dia-7" data-n="7" class=""><b>04/01</b><em>Carrossel</em><span>Sobrado pelo preço de apê</span></a><a href="#dia-8" data-n="8" class=""><b>05/01</b><em>Carrossel</em><span>Andar alto, vista livre, R$ 375 mil</span></a><a href="#dia-9" data-n="9" class=""><b>06/01</b><em>Carrossel</em><span>Apê com piscina por R$ 340 mil</span></a><a href="#dia-10" data-n="10" class="r"><b>07/01</b><em>Reels</em><span>3 imóveis até R$ 380 mil</span></a></div></div></section>
+<main class="w"><h2 style="margin-bottom:28px">Os 10 posts</h2><article id="dia-1" data-n="1"><div class="md"><div class="rail tall" tabindex="0"><video src="v29.mp4" poster="d29_1.jpg" controls playsinline preload="none"></video></div></div><div class="tx"><p class="dt">29/12, terça, 18h</p><h3>Sobrado no Parque São Domingos</h3><p class="mt">Reels · Reeditado · com música</p><p class="gl">Vídeo que estava no computador e nunca foi ao ar. Os 102 s do original viraram 20, abrindo na cozinha de granito, com corte a cada 2 segundos e o texto laranja dos Reels do perfil. Música instrumental tranquila, de casa (livre de direitos). Se quiser, troca no app por um áudio em alta antes de postar.</p><p class="wn">⚠ O corretor confirma o código e o preço (o vídeo fala em 3 quartos, 1 suíte, 2 banheiros e 2 vagas). Se já vendeu, a gente troca.</p><pre>🏡 SOBRADO NO PARQUE SÃO DOMINGOS!
+
+Já imaginou uma casa toda reformada, com sala iluminada, cozinha planejada e churrasqueira pra receber a família?
+
+🧡 3 quartos, sendo 1 suíte
+🧡 2 banheiros
+🧡 Sala com sanca e LED
+🧡 Cozinha planejada com granito
+🧡 Churrasqueira e área com claraboia
+🧡 2 vagas de garagem
+
+📍 Parque São Domingos, São Paulo
+
+📲 Fale com um corretor pelo link na bio e agende sua visita!
+
+🔑 Código: (corretor preenche)-MEUI
+
+#meuimovel #parquesaodomingos #sobradoavenda #casaavenda #zonanorte</pre><div class="bt"><button data-c="1">Copiar legenda</button><button data-d="1">Baixar vídeo</button></div><div class="ap"><button class="ok" data-ok="1" aria-pressed="false">Aprovar</button><button class="aj" data-aj="1" aria-pressed="false">Pedir ajuste</button></div><label hidden>O que mudar neste post?<textarea id="nota-1" rows="3"></textarea></label></div></article><article id="dia-2" data-n="2"><div class="md"><div class="rail" tabindex="0"><img src="d30_1.jpg" alt="Apê novinho no Piqueri por R$ 345 mil, tela 1" loading="lazy"><img src="d30_2.jpg" alt="Apê novinho no Piqueri por R$ 345 mil, tela 2" loading="lazy"><img src="d30_3.jpg" alt="Apê novinho no Piqueri por R$ 345 mil, tela 3" loading="lazy"><img src="d30_4.jpg" alt="Apê novinho no Piqueri por R$ 345 mil, tela 4" loading="lazy"><img src="d30_5.jpg" alt="Apê novinho no Piqueri por R$ 345 mil, tela 5" loading="lazy"><img src="d30_6.jpg" alt="Apê novinho no Piqueri por R$ 345 mil, tela 6" loading="lazy"><img src="d30_7.jpg" alt="Apê novinho no Piqueri por R$ 345 mil, tela 7" loading="lazy"></div></div><div class="tx"><p class="dt">30/12, quarta, 12h</p><h3>Apê novinho no Piqueri por R$ 345 mil</h3><p class="mt">Carrossel · 7 fotos · Mais procurado no ZAP</p><p class="gl">Escolhido pelo portal: é o imóvel com mais leads no ZAP (15). Se o portal provou que tem gente procurando, o Instagram mostra pra mais gente igual. Capa com a sala de LED, fotos limpas com o nome do ambiente e a última tela com preço e código.</p><pre>🏡 APÊ NOVINHO no Piqueri por R$ 345 mil!
+
+Já imaginou ser o primeiro a morar no seu apê, num prédio novo e pronto pra morar?
+
+🧡 2 dormitórios, um com sacada
+🧡 47 m² com cozinha planejada
+🧡 1 vaga coberta
+🧡 Portaria virtual 24h e reconhecimento facial
+🧡 Salão de festas e área gourmet
+🧡 Perto da estação Piqueri e da Marginal
+🧡 Aceita FGTS e financiamento
+
+📍 Piqueri, São Paulo
+💰 R$ 345.000
+
+Manda pra quem quer sair do aluguel!
+
+📲 Fale com um corretor pelo link na bio e agende sua visita!
+
+🔑 Código: AP1879-MEUI
+
+#meuimovel #piqueri #apartamentonovo #primeiroimovel #zonanorte</pre><div class="bt"><button data-c="2">Copiar legenda</button><button data-d="2">Baixar artes</button></div><div class="ap"><button class="ok" data-ok="2" aria-pressed="false">Aprovar</button><button class="aj" data-aj="2" aria-pressed="false">Pedir ajuste</button></div><label hidden>O que mudar neste post?<textarea id="nota-2" rows="3"></textarea></label></div></article><article id="dia-3" data-n="3"><div class="md"><div class="rail" tabindex="0"><img src="d31_1.jpg" alt="Feliz 2027, tela 1" loading="lazy"></div></div><div class="tx"><p class="dt">31/12, quinta, 10h</p><h3>Feliz 2027</h3><p class="mt">Foto · Data</p><p class="gl">Imagem gerada por IA: a porta de casa aberta pros fogos e a chave com o chaveiro laranja da marca.</p><pre>Que 2027 seja o ano da chave na mão. 🔑🧡
+
+Obrigado a cada cliente que confiou na Meu Imóvel em 2026. Que o próximo ano abra a porta da sua casa nova!
+
+Feliz Ano Novo! 🎆
+
+#meuimovel #feliz2027 #anonovo #freguesiadoó</pre><div class="bt"><button data-c="3">Copiar legenda</button><button data-d="3">Baixar arte</button></div><div class="ap"><button class="ok" data-ok="3" aria-pressed="false">Aprovar</button><button class="aj" data-aj="3" aria-pressed="false">Pedir ajuste</button></div><label hidden>O que mudar neste post?<textarea id="nota-3" rows="3"></textarea></label></div></article><article id="dia-4" data-n="4"><div class="md"><div class="rail tall" tabindex="0"><video src="v01.mp4" poster="d01_1.jpg" controls playsinline preload="none"></video></div></div><div class="tx"><p class="dt">01/01, sexta, 18h</p><h3>Entra comigo nesse apê</h3><p class="mt">Reels · Tour · com música</p><p class="gl">Tour do apê abrindo na sala (sem a varanda), com corte a cada 2 segundos e o texto do perfil. Música lo-fi calma, sem batida de festa. Se quiser, troca no app por um áudio em alta antes de postar.</p><p class="wn">⚠ Falta o código e o preço: o corretor que captou completa a última linha da legenda.</p><pre>🏡 Entra comigo nesse apê!
+
+Já imaginou chegar em casa e ter sala, jantar e cozinha integrados, prontos pra receber?
+
+🧡 2 quartos, sendo 1 suíte
+🧡 Sala com painel de pedra e jantar integrado
+🧡 Cozinha planejada
+🧡 Suíte com armário espelhado
+🧡 Piso de madeira nos quartos
+
+📲 Fale com um corretor pelo link na bio e agende sua visita!
+
+🔑 Código: (corretor preenche)-MEUI
+
+#meuimovel #freguesiadoó #apartamentoavenda #zonanorte #imoveissp</pre><div class="bt"><button data-c="4">Copiar legenda</button><button data-d="4">Baixar vídeo</button></div><div class="ap"><button class="ok" data-ok="4" aria-pressed="false">Aprovar</button><button class="aj" data-aj="4" aria-pressed="false">Pedir ajuste</button></div><label hidden>O que mudar neste post?<textarea id="nota-4" rows="3"></textarea></label></div></article><article id="dia-5" data-n="5"><div class="md"><div class="rail" tabindex="0"><img src="d02_1.jpg" alt="Plantão: o que muda no Minha Casa, Minha Vida em 2027, tela 1" loading="lazy"><img src="d02_2.jpg" alt="Plantão: o que muda no Minha Casa, Minha Vida em 2027, tela 2" loading="lazy"><img src="d02_3.jpg" alt="Plantão: o que muda no Minha Casa, Minha Vida em 2027, tela 3" loading="lazy"><img src="d02_4.jpg" alt="Plantão: o que muda no Minha Casa, Minha Vida em 2027, tela 4" loading="lazy"><img src="d02_5.jpg" alt="Plantão: o que muda no Minha Casa, Minha Vida em 2027, tela 5" loading="lazy"></div></div><div class="tx"><p class="dt">02/01, sábado, 11h</p><h3>Plantão: o que muda no Minha Casa, Minha Vida em 2027</h3><p class="mt">Carrossel · 5 telas · Pauta do momento</p><p class="gl">No visual do Plantão de verdade: texto grande, ícones e a pílula laranja. Em 17/12 o Conselho do FGTS aprovou juros menores e teto de imóvel mais alto. Post explicativo é o que a pessoa salva e manda pro amigo, e hoje salvar e compartilhar pesa mais que curtir.</p><p class="wn">⚠ Os números são da decisão de 17/12 e só valem depois da regulamentação. O post já fala isso. Sem citar faixa de renda.</p><pre>📌 Minha Casa, Minha Vida: o que muda em 2027
+
+Em 17 de dezembro, o Conselho do FGTS aprovou mudanças no programa:
+
+🧡 Juros menores em duas faixas (de 8,16% para 7,5% e de 10% para 9% ao ano)
+🧡 Teto do imóvel cerca de 7% maior nas faixas 1 e 2
+🧡 Começa a valer depois da regulamentação
+🧡 Contratos já assinados não mudam automaticamente
+
+Juro menor é parcela menor. Quer saber quanto ficaria a sua? A gente simula com você.
+
+Salva e manda pra quem quer comprar o primeiro imóvel em 2027.
+
+📲 Fale com um corretor pelo link na bio e agende sua visita!
+
+#meuimovel #minhacasaminhavida #mcmv2027 #financiamentoimobiliario #primeiroimovel</pre><div class="bt"><button data-c="5">Copiar legenda</button><button data-d="5">Baixar artes</button></div><div class="ap"><button class="ok" data-ok="5" aria-pressed="false">Aprovar</button><button class="aj" data-aj="5" aria-pressed="false">Pedir ajuste</button></div><label hidden>O que mudar neste post?<textarea id="nota-5" rows="3"></textarea></label></div></article><article id="dia-6" data-n="6"><div class="md"><div class="rail" tabindex="0"><img src="d03_1.jpg" alt="Morar sozinho por R$ 209 mil, tela 1" loading="lazy"><img src="d03_2.jpg" alt="Morar sozinho por R$ 209 mil, tela 2" loading="lazy"><img src="d03_3.jpg" alt="Morar sozinho por R$ 209 mil, tela 3" loading="lazy"><img src="d03_4.jpg" alt="Morar sozinho por R$ 209 mil, tela 4" loading="lazy"><img src="d03_5.jpg" alt="Morar sozinho por R$ 209 mil, tela 5" loading="lazy"><img src="d03_6.jpg" alt="Morar sozinho por R$ 209 mil, tela 6" loading="lazy"><img src="d03_7.jpg" alt="Morar sozinho por R$ 209 mil, tela 7" loading="lazy"></div></div><div class="tx"><p class="dt">03/01, domingo, 11h</p><h3>Morar sozinho por R$ 209 mil</h3><p class="mt">Carrossel · 7 fotos · Mais procurado no ZAP</p><p class="gl">Escolhido pelo portal: 11 leads no ZAP, o apê mais barato entre os que mais puxam contato. Manchete que a pessoa manda pro amigo que paga aluguel sozinho.</p><pre>🏡 MORAR SOZINHO por R$ 209 mil!
+
+Já imaginou trocar o aluguel por um apê novinho, com chave na mão?
+
+🧡 1 dormitório
+🧡 Sala com espaço pra 2 ambientes
+🧡 Cozinha e área de serviço
+🧡 Prédio novo, pronto pra morar
+🧡 Aceita financiamento
+
+📍 Jardim Maristela, São Paulo
+💰 R$ 209.000
+
+Manda pra quem quer sair do aluguel!
+
+📲 Fale com um corretor pelo link na bio e agende sua visita!
+
+🔑 Código: AP2930-MEUI
+
+#meuimovel #apartamentonovo #primeiroimovel #sairdoaluguel #zonanorte</pre><div class="bt"><button data-c="6">Copiar legenda</button><button data-d="6">Baixar artes</button></div><div class="ap"><button class="ok" data-ok="6" aria-pressed="false">Aprovar</button><button class="aj" data-aj="6" aria-pressed="false">Pedir ajuste</button></div><label hidden>O que mudar neste post?<textarea id="nota-6" rows="3"></textarea></label></div></article><article id="dia-7" data-n="7"><div class="md"><div class="rail" tabindex="0"><img src="d04_1.jpg" alt="Sobrado pelo preço de apê, tela 1" loading="lazy"><img src="d04_2.jpg" alt="Sobrado pelo preço de apê, tela 2" loading="lazy"><img src="d04_3.jpg" alt="Sobrado pelo preço de apê, tela 3" loading="lazy"><img src="d04_4.jpg" alt="Sobrado pelo preço de apê, tela 4" loading="lazy"><img src="d04_5.jpg" alt="Sobrado pelo preço de apê, tela 5" loading="lazy"><img src="d04_6.jpg" alt="Sobrado pelo preço de apê, tela 6" loading="lazy"><img src="d04_7.jpg" alt="Sobrado pelo preço de apê, tela 7" loading="lazy"></div></div><div class="tx"><p class="dt">04/01, segunda, 12h</p><h3>Sobrado pelo preço de apê</h3><p class="mt">Carrossel · 7 fotos · Mais procurado no ZAP</p><p class="gl">Escolhido pelo portal: 6 leads no ZAP. Sobrado de 85 m² em condomínio fechado pelo preço dos apês de 2 dorms da região, com os móveis planejados. Capa na cozinha.</p><pre>🏡 SOBRADO PELO PREÇO DE APÊ! R$ 380 mil em condomínio fechado!
+
+Já imaginou ter casa, com segurança de condomínio e os móveis planejados já instalados?
+
+🧡 85 m² com 2 dormitórios e 2 banheiros
+🧡 Cozinha, quartos e banheiros planejados
+🧡 Porão de 20 m²
+🧡 1 vaga de garagem
+🧡 Condomínio fechado e silencioso
+🧡 900 m da futura estação Vila Cardoso (Linha Laranja)
+
+📍 Freguesia do Ó, São Paulo (cond. Villa Nina)
+💰 R$ 380.000
+
+📲 Fale com um corretor pelo link na bio e agende sua visita!
+
+🔑 Código: SO1365-MEUI
+
+#meuimovel #sobradoemcondominio #casaavenda #freguesiadoó #zonanorte</pre><div class="bt"><button data-c="7">Copiar legenda</button><button data-d="7">Baixar artes</button></div><div class="ap"><button class="ok" data-ok="7" aria-pressed="false">Aprovar</button><button class="aj" data-aj="7" aria-pressed="false">Pedir ajuste</button></div><label hidden>O que mudar neste post?<textarea id="nota-7" rows="3"></textarea></label></div></article><article id="dia-8" data-n="8"><div class="md"><div class="rail" tabindex="0"><img src="d05_1.jpg" alt="Andar alto, vista livre, R$ 375 mil, tela 1" loading="lazy"><img src="d05_2.jpg" alt="Andar alto, vista livre, R$ 375 mil, tela 2" loading="lazy"><img src="d05_3.jpg" alt="Andar alto, vista livre, R$ 375 mil, tela 3" loading="lazy"><img src="d05_4.jpg" alt="Andar alto, vista livre, R$ 375 mil, tela 4" loading="lazy"><img src="d05_5.jpg" alt="Andar alto, vista livre, R$ 375 mil, tela 5" loading="lazy"><img src="d05_6.jpg" alt="Andar alto, vista livre, R$ 375 mil, tela 6" loading="lazy"><img src="d05_7.jpg" alt="Andar alto, vista livre, R$ 375 mil, tela 7" loading="lazy"></div></div><div class="tx"><p class="dt">05/01, terça, 12h</p><h3>Andar alto, vista livre, R$ 375 mil</h3><p class="mt">Carrossel · 7 fotos · Lazer</p><p class="gl">Escolhido pelo portal: 4 leads no ZAP. Capa com a vista de verdade da janela; a piscina vem logo na segunda foto.</p><pre>🏡 ANDAR ALTO E VISTA LIVRE por R$ 375 mil!
+
+Já imaginou acordar com essa vista e ter piscina, quadra e academia sem sair do condomínio?
+
+🧡 2 dormitórios
+🧡 52 m² com sacada
+🧡 1 vaga de garagem
+🧡 Piscina, quadra, academia e playground
+🧡 Portaria 24h e elevador
+
+📍 Jardim Monjolo, São Paulo
+💰 R$ 375.000
+
+📲 Fale com um corretor pelo link na bio e agende sua visita!
+
+🔑 Código: AP4958-MEUI
+
+#meuimovel #apartamentoavenda #vistalivre #condominioclube #zonanorte</pre><div class="bt"><button data-c="8">Copiar legenda</button><button data-d="8">Baixar artes</button></div><div class="ap"><button class="ok" data-ok="8" aria-pressed="false">Aprovar</button><button class="aj" data-aj="8" aria-pressed="false">Pedir ajuste</button></div><label hidden>O que mudar neste post?<textarea id="nota-8" rows="3"></textarea></label></div></article><article id="dia-9" data-n="9"><div class="md"><div class="rail" tabindex="0"><img src="d06_1.jpg" alt="Apê com piscina por R$ 340 mil, tela 1" loading="lazy"><img src="d06_2.jpg" alt="Apê com piscina por R$ 340 mil, tela 2" loading="lazy"><img src="d06_3.jpg" alt="Apê com piscina por R$ 340 mil, tela 3" loading="lazy"><img src="d06_4.jpg" alt="Apê com piscina por R$ 340 mil, tela 4" loading="lazy"><img src="d06_5.jpg" alt="Apê com piscina por R$ 340 mil, tela 5" loading="lazy"><img src="d06_6.jpg" alt="Apê com piscina por R$ 340 mil, tela 6" loading="lazy"><img src="d06_7.jpg" alt="Apê com piscina por R$ 340 mil, tela 7" loading="lazy"></div></div><div class="tx"><p class="dt">06/01, quarta, 12h</p><h3>Apê com piscina por R$ 340 mil</h3><p class="mt">Carrossel · 7 fotos · Parcela baixa</p><p class="gl">A piscina abre o carrossel: é o que faz parar o dedo. Depois, os ambientes com nome e a ficha no final.</p><pre>🏡 APÊ COM PISCINA na Freguesia do Ó por R$ 340 mil!
+
+Já imaginou morar num condomínio com piscina e lazer completo, pagando parcela de apê compacto?
+
+🧡 52 m² bem distribuídos
+🧡 2 dormitórios
+🧡 Banheiro reformado
+🧡 1 vaga de garagem
+🧡 Piscinas, quadra e playground
+🧡 Minimercado 24h no condomínio
+
+📍 Freguesia do Ó, São Paulo
+💰 R$ 340.000
+
+Manda pra quem quer sair do aluguel!
+
+📲 Fale com um corretor pelo link na bio e agende sua visita!
+
+🔑 Código: AP5422-MEUI
+
+#meuimovel #freguesiadoó #apartamentoavenda #zonanorte #imoveissp</pre><div class="bt"><button data-c="9">Copiar legenda</button><button data-d="9">Baixar artes</button></div><div class="ap"><button class="ok" data-ok="9" aria-pressed="false">Aprovar</button><button class="aj" data-aj="9" aria-pressed="false">Pedir ajuste</button></div><label hidden>O que mudar neste post?<textarea id="nota-9" rows="3"></textarea></label></div></article><article id="dia-10" data-n="10"><div class="md"><div class="rail tall" tabindex="0"><video src="v07.mp4" poster="d07_1.jpg" controls playsinline preload="none"></video></div></div><div class="tx"><p class="dt">07/01, quinta, 18h</p><h3>3 imóveis até R$ 380 mil</h3><p class="mt">Reels · Top 3 · com música</p><p class="gl">Os três mais procurados no ZAP até R$ 380 mil, num Reels só. Batida leve, corte a cada 1,7 s. Se quiser, troca no app por um áudio em alta antes de postar.</p><pre>🏡 3 IMÓVEIS ATÉ R$ 380 MIL pra sair do aluguel em 2027!
+
+1️⃣ AP2930 · Apê novo, 1 dorm · Jardim Maristela · R$ 209 mil
+2️⃣ AP1879 · Apê novo, 2 dorms · Piqueri · R$ 345 mil
+3️⃣ SO1365 · Sobrado em condomínio · Freguesia do Ó · R$ 380 mil
+
+Manda pra quem tá procurando!
+
+📲 Fale com um corretor pelo link na bio e agende sua visita!
+
+#meuimovel #primeiroimovel #sairdoaluguel #imoveissp #zonanorte</pre><div class="bt"><button data-c="10">Copiar legenda</button><button data-d="10">Baixar vídeo</button></div><div class="ap"><button class="ok" data-ok="10" aria-pressed="false">Aprovar</button><button class="aj" data-aj="10" aria-pressed="false">Pedir ajuste</button></div><label hidden>O que mudar neste post?<textarea id="nota-10" rows="3"></textarea></label></div></article></main>
+<section class="bank"><div class="w"><h2>O que já está no ar</h2><p style="color:var(--mu);margin:8px 0 18px">Os últimos posts do perfil. São todos de dezembro, então ficam fora desta grade pra não repetir conteúdo recente. Os corretores apontam o que vendeu ou saiu, pra gente saber o que pode voltar em fevereiro, reeditado.</p><div class="scroll"><table><thead><tr><th>Data</th><th>Post</th><th>Reação</th><th>Sugestão</th></tr></thead><tbody><tr><td>17/12</td><td>Casa com piscina R$ 1 mi (foto)</td><td class="nr">83 ❤</td><td>Fora até fev. Se não vender, volta como vídeo novo com o preço de R$ 990 mil.</td></tr><tr><td>15/12</td><td>Sobrado novo no Imirim, R$ 950 mil</td><td class="nr">16 ❤</td><td>Pouca reação. Se voltar, trocar a capa pela foto mais bonita da casa.</td></tr><tr><td>14/12</td><td>Itaú no Minha Casa, Minha Vida</td><td class="nr">47 ❤ · 13 💬</td><td>Recente. A pauta segue viva no Plantão de 02/01.</td></tr><tr><td>09/12</td><td>Casa com piscina R$ 1 mi (Reels)</td><td class="nr">197 ❤ · 39 💬</td><td>O que mais gerou conversa. Recente: em fev, regravar a abertura com o preço novo.</td></tr><tr><td>08/12</td><td>Porteira fechada R$ 895 mil</td><td class="nr">240 ❤ · 6 💬</td><td>O que mais teve curtida. Em fev, a fórmula volta com outro imóvel porteira fechada.</td></tr><tr><td>04/12</td><td>Térrea em condomínio R$ 490 mil</td><td class="nr">15 ❤ · 1 💬</td><td>Se ainda estiver à venda, refazer com a entrada parcelada na capa.</td></tr><tr><td>04/12</td><td>Aviso: instabilidade na Caixa</td><td class="nr">4 ❤</td><td>Aviso do dia. Não volta.</td></tr><tr><td>02/12</td><td>Casa em Santana de Parnaíba</td><td class="nr">29 ❤ · 2 💬</td><td>Fora da região da imobiliária. Não priorizar.</td></tr><tr><td>02/12</td><td>Apê com lazer R$ 340 mil</td><td class="nr">39 ❤</td><td>Faixa de preço que mais procura. Pode voltar em fev, reeditado.</td></tr></tbody></table></div></div></section>
+<div class="bar"><span id="ct" role="status">0 de 10 respondidos</span><div><button id="todos">Aprovar o que falta</button><button id="cp">Copiar resposta</button><a id="wa" href="https://wa.me/" target="_blank" rel="noopener">Enviar no WhatsApp</a></div></div>
+<script>{
+const D=[{"n": 1, "t": "Sobrado no Parque São Domingos", "l": "🏡 SOBRADO NO PARQUE SÃO DOMINGOS!\n\nJá imaginou uma casa toda reformada, com sala iluminada, cozinha planejada e churrasqueira pra receber a família?\n\n🧡 3 quartos, sendo 1 suíte\n🧡 2 banheiros\n🧡 Sala com sanca e LED\n🧡 Cozinha planejada com granito\n🧡 Churrasqueira e área com claraboia\n🧡 2 vagas de garagem\n\n📍 Parque São Domingos, São Paulo\n\n📲 Fale com um corretor pelo link na bio e agende sua visita!\n\n🔑 Código: (corretor preenche)-MEUI\n\n#meuimovel #parquesaodomingos #sobradoavenda #casaavenda #zonanorte", "m": ["v29.mp4"]}, {"n": 2, "t": "Apê novinho no Piqueri por R$ 345 mil", "l": "🏡 APÊ NOVINHO no Piqueri por R$ 345 mil!\n\nJá imaginou ser o primeiro a morar no seu apê, num prédio novo e pronto pra morar?\n\n🧡 2 dormitórios, um com sacada\n🧡 47 m² com cozinha planejada\n🧡 1 vaga coberta\n🧡 Portaria virtual 24h e reconhecimento facial\n🧡 Salão de festas e área gourmet\n🧡 Perto da estação Piqueri e da Marginal\n🧡 Aceita FGTS e financiamento\n\n📍 Piqueri, São Paulo\n💰 R$ 345.000\n\nManda pra quem quer sair do aluguel!\n\n📲 Fale com um corretor pelo link na bio e agende sua visita!\n\n🔑 Código: AP1879-MEUI\n\n#meuimovel #piqueri #apartamentonovo #primeiroimovel #zonanorte", "m": ["d30_1.jpg", "d30_2.jpg", "d30_3.jpg", "d30_4.jpg", "d30_5.jpg", "d30_6.jpg", "d30_7.jpg"]}, {"n": 3, "t": "Feliz 2027", "l": "Que 2027 seja o ano da chave na mão. 🔑🧡\n\nObrigado a cada cliente que confiou na Meu Imóvel em 2026. Que o próximo ano abra a porta da sua casa nova!\n\nFeliz Ano Novo! 🎆\n\n#meuimovel #feliz2027 #anonovo #freguesiadoó", "m": ["d31_1.jpg"]}, {"n": 4, "t": "Entra comigo nesse apê", "l": "🏡 Entra comigo nesse apê!\n\nJá imaginou chegar em casa e ter sala, jantar e cozinha integrados, prontos pra receber?\n\n🧡 2 quartos, sendo 1 suíte\n🧡 Sala com painel de pedra e jantar integrado\n🧡 Cozinha planejada\n🧡 Suíte com armário espelhado\n🧡 Piso de madeira nos quartos\n\n📲 Fale com um corretor pelo link na bio e agende sua visita!\n\n🔑 Código: (corretor preenche)-MEUI\n\n#meuimovel #freguesiadoó #apartamentoavenda #zonanorte #imoveissp", "m": ["v01.mp4"]}, {"n": 5, "t": "Plantão: o que muda no Minha Casa, Minha Vida em 2027", "l": "📌 Minha Casa, Minha Vida: o que muda em 2027\n\nEm 17 de dezembro, o Conselho do FGTS aprovou mudanças no programa:\n\n🧡 Juros menores em duas faixas (de 8,16% para 7,5% e de 10% para 9% ao ano)\n🧡 Teto do imóvel cerca de 7% maior nas faixas 1 e 2\n🧡 Começa a valer depois da regulamentação\n🧡 Contratos já assinados não mudam automaticamente\n\nJuro menor é parcela menor. Quer saber quanto ficaria a sua? A gente simula com você.\n\nSalva e manda pra quem quer comprar o primeiro imóvel em 2027.\n\n📲 Fale com um corretor pelo link na bio e agende sua visita!\n\n#meuimovel #minhacasaminhavida #mcmv2027 #financiamentoimobiliario #primeiroimovel", "m": ["d02_1.jpg", "d02_2.jpg", "d02_3.jpg", "d02_4.jpg", "d02_5.jpg"]}, {"n": 6, "t": "Morar sozinho por R$ 209 mil", "l": "🏡 MORAR SOZINHO por R$ 209 mil!\n\nJá imaginou trocar o aluguel por um apê novinho, com chave na mão?\n\n🧡 1 dormitório\n🧡 Sala com espaço pra 2 ambientes\n🧡 Cozinha e área de serviço\n🧡 Prédio novo, pronto pra morar\n🧡 Aceita financiamento\n\n📍 Jardim Maristela, São Paulo\n💰 R$ 209.000\n\nManda pra quem quer sair do aluguel!\n\n📲 Fale com um corretor pelo link na bio e agende sua visita!\n\n🔑 Código: AP2930-MEUI\n\n#meuimovel #apartamentonovo #primeiroimovel #sairdoaluguel #zonanorte", "m": ["d03_1.jpg", "d03_2.jpg", "d03_3.jpg", "d03_4.jpg", "d03_5.jpg", "d03_6.jpg", "d03_7.jpg"]}, {"n": 7, "t": "Sobrado pelo preço de apê", "l": "🏡 SOBRADO PELO PREÇO DE APÊ! R$ 380 mil em condomínio fechado!\n\nJá imaginou ter casa, com segurança de condomínio e os móveis planejados já instalados?\n\n🧡 85 m² com 2 dormitórios e 2 banheiros\n🧡 Cozinha, quartos e banheiros planejados\n🧡 Porão de 20 m²\n🧡 1 vaga de garagem\n🧡 Condomínio fechado e silencioso\n🧡 900 m da futura estação Vila Cardoso (Linha Laranja)\n\n📍 Freguesia do Ó, São Paulo (cond. Villa Nina)\n💰 R$ 380.000\n\n📲 Fale com um corretor pelo link na bio e agende sua visita!\n\n🔑 Código: SO1365-MEUI\n\n#meuimovel #sobradoemcondominio #casaavenda #freguesiadoó #zonanorte", "m": ["d04_1.jpg", "d04_2.jpg", "d04_3.jpg", "d04_4.jpg", "d04_5.jpg", "d04_6.jpg", "d04_7.jpg"]}, {"n": 8, "t": "Andar alto, vista livre, R$ 375 mil", "l": "🏡 ANDAR ALTO E VISTA LIVRE por R$ 375 mil!\n\nJá imaginou acordar com essa vista e ter piscina, quadra e academia sem sair do condomínio?\n\n🧡 2 dormitórios\n🧡 52 m² com sacada\n🧡 1 vaga de garagem\n🧡 Piscina, quadra, academia e playground\n🧡 Portaria 24h e elevador\n\n📍 Jardim Monjolo, São Paulo\n💰 R$ 375.000\n\n📲 Fale com um corretor pelo link na bio e agende sua visita!\n\n🔑 Código: AP4958-MEUI\n\n#meuimovel #apartamentoavenda #vistalivre #condominioclube #zonanorte", "m": ["d05_1.jpg", "d05_2.jpg", "d05_3.jpg", "d05_4.jpg", "d05_5.jpg", "d05_6.jpg", "d05_7.jpg"]}, {"n": 9, "t": "Apê com piscina por R$ 340 mil", "l": "🏡 APÊ COM PISCINA na Freguesia do Ó por R$ 340 mil!\n\nJá imaginou morar num condomínio com piscina e lazer completo, pagando parcela de apê compacto?\n\n🧡 52 m² bem distribuídos\n🧡 2 dormitórios\n🧡 Banheiro reformado\n🧡 1 vaga de garagem\n🧡 Piscinas, quadra e playground\n🧡 Minimercado 24h no condomínio\n\n📍 Freguesia do Ó, São Paulo\n💰 R$ 340.000\n\nManda pra quem quer sair do aluguel!\n\n📲 Fale com um corretor pelo link na bio e agende sua visita!\n\n🔑 Código: AP5422-MEUI\n\n#meuimovel #freguesiadoó #apartamentoavenda #zonanorte #imoveissp", "m": ["d06_1.jpg", "d06_2.jpg", "d06_3.jpg", "d06_4.jpg", "d06_5.jpg", "d06_6.jpg", "d06_7.jpg"]}, {"n": 10, "t": "3 imóveis até R$ 380 mil", "l": "🏡 3 IMÓVEIS ATÉ R$ 380 MIL pra sair do aluguel em 2027!\n\n1️⃣ AP2930 · Apê novo, 1 dorm · Jardim Maristela · R$ 209 mil\n2️⃣ AP1879 · Apê novo, 2 dorms · Piqueri · R$ 345 mil\n3️⃣ SO1365 · Sobrado em condomínio · Freguesia do Ó · R$ 380 mil\n\nManda pra quem tá procurando!\n\n📲 Fale com um corretor pelo link na bio e agende sua visita!\n\n#meuimovel #primeiroimovel #sairdoaluguel #imoveissp #zonanorte", "m": ["v07.mp4"]}];const N=D.length;
+const K='meuimovel-virada27',$=(s,r=document)=>r.querySelector(s),$$=s=>document.querySelectorAll(s);let S={};try{S=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+function resumo(){const ok=D.filter(x=>S[x.n]?.s=='ok').map(x=>x.n),aj=D.filter(x=>S[x.n]?.s=='aj');let r='Meu Imóvel, 29/12 a 07/01\n\n';r+=ok.length==N?'Tudo aprovado.':'Aprovados: '+(ok.length?ok.map(n=>'post '+n).join(', '):'nenhum ainda');if(aj.length)r+='\n\nAjustes:\n'+aj.map(x=>'Post '+x.n+' ('+x.t+'): '+(S[x.n].o||'ver comigo')).join('\n');const f=N-ok.length-aj.length;if(f&&ok.length+aj.length)r+='\n\nFalta responder: '+f;return r}
+function draw(){let c=0;D.forEach(x=>{const s=S[x.n]?.s,a=$('#dia-'+x.n);if(s)c++;$('.ok',a).setAttribute('aria-pressed',s=='ok');$('.ok',a).textContent=s=='ok'?'Aprovado':'Aprovar';$('.aj',a).setAttribute('aria-pressed',s=='aj');$('label',a).hidden=s!='aj';const k=$('.cl a[data-n="'+x.n+'"]');k.classList.toggle('s-ok',s=='ok');k.classList.toggle('s-aj',s=='aj')});$('#ct').textContent=c+' de '+N+' respondidos';$('#wa').href='https://wa.me/?text='+encodeURIComponent(resumo())}
+D.forEach(x=>{const t=$('#nota-'+x.n);t.value=S[x.n]?.o||'';t.oninput=()=>{S[x.n]={s:'aj',o:t.value};save();draw()}});
+const set=(n,s)=>{S[n]=S[n]?.s==s?{o:S[n].o}:{s,o:S[n]?.o};save();draw()};
+$$('[data-ok]').forEach(b=>b.onclick=()=>set(b.dataset.ok,'ok'));$$('[data-aj]').forEach(b=>b.onclick=()=>{set(b.dataset.aj,'aj');const t=$('#nota-'+b.dataset.aj);if(!t.closest('label').hidden)t.focus()});
+$('#todos').onclick=()=>{D.forEach(x=>{if(!S[x.n]?.s)S[x.n]={s:'ok'}});save();draw()};
+const flash=(b,t)=>{const o=b.dataset.o||(b.dataset.o=b.textContent);b.textContent=t;setTimeout(()=>b.textContent=o,1800)};
+const copy=async(b,t)=>{try{await navigator.clipboard.writeText(t);flash(b,'Copiado')}catch(e){flash(b,'Selecione e copie')}};
+$$('[data-c]').forEach(b=>b.onclick=()=>copy(b,D.find(x=>x.n==b.dataset.c).l));$('#cp').onclick=e=>copy(e.currentTarget,resumo());$('#cbio').onclick=e=>copy(e.currentTarget,$('#bio').textContent);
+const dl=window.claude?.use?window.claude.use('downloads').catch(()=>null):Promise.resolve(null);
+async function baixar(b,fs,pre){flash(b,'Preparando');try{const d=await Promise.race([dl,new Promise(r=>setTimeout(()=>r(null),4000))]);for(let i=0;i<fs.length;i++){const q=await fetch(''+fs[i]).then(r=>r.blob()),nm=pre+(fs.length>1?'-'+(i+1):'')+'.'+fs[i].split('.').pop();if(d)await d.save({filename:nm,data:q});else{const a=document.createElement('a');a.href=URL.createObjectURL(q);a.download=nm;a.click()}}flash(b,'Pronto')}catch(e){flash(b,'Não baixou')}}
+$$('[data-d]').forEach(b=>b.onclick=()=>{const x=D.find(x=>x.n==b.dataset.d);baixar(b,x.m,'meuimovel-'+String(x.n).padStart(2,'0'))});
+$$('video').forEach(v=>v.addEventListener('play',()=>$$('video').forEach(o=>o!==v&&o.pause())));draw();
+}</script></body></html>
